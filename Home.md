@@ -5,5 +5,3 @@
 * [DCS-BIOS Versions](https://github.com//DCSFlightpanels/dcs-bios/wiki/DCS-BIOS-Versions)
 * [DCS BIOS Arduino Library](https://github.com//DCSFlightpanels/dcs-bios/wiki/DCS-BIOS--Arduino-Library)
 * [DCS BIOS Tuning](https://github.com//DCSFlightpanels/dcs-bios/wiki/DCS-BIOS-Tuning)
-* [Github Issues](https://github.com//DCSFlightpanels/dcs-bios/wiki/Creating-Github-Issue(s)-(bug-reports---feature-requests))
-* [Using existing profile](https://github.com//DCSFlightpanels/dcs-bios/wiki/Using-already-existing-profile-(dcs-bios-Profiles))
