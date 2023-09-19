@@ -44,7 +44,7 @@ This is a cockpit control defined within DCS-BIOS. All controls have some genera
 The control's unique identifier e.g. ```FLAPS_SWITCH``` is used when working with the ```lua``` and ```JSON``` files but it is not broadcast over the socket. Instead the client must listen for the control's ```address```.
 
 ## Aircraft Lua Files
-Each aircraft (airframe) has a lua file containing definitions of all the DCS-BIOS controls. These have been made by someone digging through the DCS aircraft and finding out all the proper arguments for manipulating the cockpit controls. It takes some time making mapping all these controls.
+Each aircraft (airframe) has a lua file containing definitions of all the DCS-BIOS controls. The contents of the file creates a ```DCS-BIOS Module```. These have been made by someone digging through the DCS aircraft and finding out all the proper arguments for manipulating the cockpit controls. It takes some time making mapping all these controls.
 
 ![p51_lua_definitions](https://github.com/DCS-Skunkworks/dcs-bios/assets/10453261/d42f76b2-7b14-463c-8aae-3ce399c5b641)
 
