@@ -41,7 +41,7 @@ String data starts with an address and address increases for each character. The
 
 ## DCS-BIOS Control
 This is a cockpit control defined within DCS-BIOS. All controls have some general information but they differ depending on what type of physical control they represent. It can also be a string that is displayed in a cockpit control.
-The control's unique identifier e.g. ```FLAPS_SWITCH``` is used when working with the ```lua``` and ```JSON``` files but it is not broadcast over the socket. Instead the client must listen for the control's ```address```.
+The control's unique identifier e.g. ```FLAPS_SWITCH``` is used when sending commands to DCS-BIOS but it is not broadcast over the socket to the client. Instead the client must listen for the control's ```address```.
 
 ## Aircraft Lua Files
 Each aircraft (airframe) has a lua file containing definitions of all the DCS-BIOS controls. The contents of the file creates a ```DCS-BIOS Module```. These have been made by someone digging through the DCS aircraft and finding out all the proper arguments for manipulating the cockpit controls. It takes some time making mapping all these controls.
