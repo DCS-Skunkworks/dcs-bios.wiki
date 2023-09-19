@@ -5,6 +5,9 @@
 * [Aircraft Lua Files](#Aircraft-Lua-Files)
 * [Aircraft JSON Files](#Aircraft-JSON-Files)
 
+## Terminology
+* ```DCS-BIOS Control```, a physical cockpit control defined within DCS-BIOS. E.g. Gear Lever ```GEAR_LEVER```.
+* ```DCS-BIOS Module```, all controls pertaining to a DCS aircraft and all defined inside a ```lua``` file. E.g. ```P-51D.lua```
 
 ## Sending
 DCS-BIOS exports (sends) cockpit data from Digital Combat Simulator (DCS) over a UDP socket.
