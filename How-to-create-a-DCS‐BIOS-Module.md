@@ -1,1 +1,1 @@
-asd
+* [Create your lua file](https://github.com/DCS-Skunkworks/dcs-bios/wiki/Create-your-lua-file)
