@@ -8,7 +8,7 @@ We will use P-51D (P-51D.json) as an example :
 
 * ```P-51D``` is the DCS-BIOS Module Name, also the file name.
 * The ```0x5000``` is the base address for this module, this must not collide with other modules
-* ```"P-51D", "TF-51D", "P-51D-30-NA"``` These are Digital Combat Simulator's identifiers for the airplanes. In this case they are variants of the P-51D. So this module will be loaded by DCS-BIOS if any of those planes are flown. By keeping them all in the ```P-51D.lua``` the DCS-BIOS module is easier to maintain. Usually there is only the one entry.
+* ```"P-51D", "TF-51D", "P-51D-30-NA"``` These are Digital Combat Simulator's identifiers for the airplanes. In this case they are variants of the P-51D. This DCS-BIOS module will be loaded if any of those planes are flown. By keeping them all in the ```P-51D.lua``` the DCS-BIOS module is easier to maintain. Usually there is only the one entry.
 * ```P_51D``` is the local lua object name.
 
 ## Footer
