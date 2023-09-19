@@ -2,7 +2,7 @@
 * Open up an existing lua and use it as an example.
 
 ## Header
-We will use P-51D as an example :
+We will use P-51D (P-51D.json) as an example :
 
 ![p51_module_header](https://github.com/DCS-Skunkworks/dcs-bios/assets/10453261/7d439fad-bdca-41f8-80f0-7de9ff05c766)
 
