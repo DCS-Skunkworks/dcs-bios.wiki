@@ -9,6 +9,6 @@ You are going to need to search for information in lua files located here ```DCS
 * ```devices.lua``` contains information about device categories
 * ```mainpanel_init.lua```, information on main panel controls
 * ```command_defs.lua```, command id definitions
-* ```clickabledata.lua```, here the parts of a control tied together
+* ```clickabledata.lua```, here the controls composed
 
 There are other files too, it depends on the developer of the DCS model. 
