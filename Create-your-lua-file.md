@@ -16,5 +16,5 @@ The file must return the local lua object in the end of the file as such :
 
 ```return P_51D```
 
-## Anything in Header and Footer
+## Anything between Header and Footer
 That is where you add your controls, digging into DCS files, using ModelViewer2.exe and test, test, test. It takes times and no two DCS modules are the same.
