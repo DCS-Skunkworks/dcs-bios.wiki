@@ -8,7 +8,6 @@
 ## Sending
 DCS-BIOS exports (sends) cockpit data from Digital Combat Simulator (DCS) over a UDP socket.
 
-DCS-BIOS only sends uint data over the socket.
 
 * uint data, stating the position for a ```switch```, ```dial```, ```knob```
 * string data, can be frequencies ```127.000``` or other information from a cockpit display e.g. ```Waypoint : 1```
