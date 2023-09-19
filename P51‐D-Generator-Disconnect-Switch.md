@@ -19,8 +19,29 @@ When you place your cursor on the connector box for the generator you will see a
 ![p51_gen_arg_change_mw](https://github.com/DCS-Skunkworks/dcs-bios/assets/10453261/bf6c5199-8ecb-4f66-9394-3d9b82c608cd)
 
 You can now go to that argument in the ```Args``` window of model viewer and with the slider you can see that the control moves.
-Now we have ```102``` which is the ```argument_id``` for the control.
+Now we have verified that ```102``` is the ```argument_id``` for the control.
 
 Now we need the device category ID which we will find from several files.
 
+Searching for ```ptn_102``` or ```102``` in the ```DCS World\Mods\aircraft\P-51D\Cockpit\Scripts\``` shows this entry in ```clickabledata.lua```.
 ![p51_gen_clickable_data_device](https://github.com/DCS-Skunkworks/dcs-bios/assets/10453261/a409d5a5-a164-48ab-ab50-6d66acc3276c)
+
+There the device category is listed. We need the actual ID which is a number. So opening ```devices.lua``` we find that this.
+![p51_devices_list_get_highlighted](https://github.com/DCS-Skunkworks/dcs-bios/assets/10453261/de248ef8-e3fc-45a3-8004-46a49482feba)
+
+The device category ID is ```14```.
+
+Now we need the ```command ID``` for the control. Going back to ```clickabledata.lua``` we have this piece of information.
+
+![p51_gen_command](https://github.com/DCS-Skunkworks/dcs-bios/assets/10453261/4fe7354f-c24a-4228-98bb-1b9ec01bcaad)
+
+It is Button3 we are interested in. We find information about that in the ```command_defs.lua``` file. 
+
+![p51_gen_command_def_lua](https://github.com/DCS-Skunkworks/dcs-bios/assets/10453261/f398e1ca-a9dd-4396-a476-301d68c5c346)
+
+You can see that the command start with ```3000``` so for each button in the list you add ```1```. We can deduce that the ```command ID``` is ```3003```.
+
+Now you have enough information to create the control in DCS-BIOS.
+
+![p51_gen_lua_definition](https://github.com/DCS-Skunkworks/dcs-bios/assets/10453261/3af4594f-5022-4072-bbf6-bfc6cad3d4a5)
+
