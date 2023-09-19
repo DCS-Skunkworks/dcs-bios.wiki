@@ -1,6 +1,7 @@
 * [Sending](#Sending)
 * [Receiving](#Receiving)
 * [Encoding](#Encoding)
+* [DCS-BIOS Control](#DCS-BIOS-Control)
 * [Aircraft Lua Files](#Aircraft-Lua-Files)
 * [Aircraft JSON Files](#Aircraft-JSON-Files)
 
@@ -35,8 +36,12 @@ so that it can be read from the byte stream in the receiving end.
 ### ```string data```
 String data starts with an address and for each character in the address increases. The data must be converted into a string in the receiving end. It is send in little endian mode.
 
+## DCS-BIOS Control
+This is a cockpit control defined within DCS-BIOS. All controls have some general information but they differ depending on what type of physical control they represent. It can also be a string that is displayed in a cockpit control.
+The control's unique identifier e.g. ```FLAPS_SWITCH``` is used when working with the ```lua``` and ```JSON``` files but it is not broadcast over the socket. Instead the client must listen for the control's ```address```.
+
 ## Aircraft Lua Files
-Each aircraft (airframe) has a lua file containing definitions of all the controls. These have been made by someone digging through the DCS aircraft and finding out all the proper arguments for manipulating the cockpit controls. It takes some time making mapping all these controls.
+Each aircraft (airframe) has a lua file containing definitions of all the DCS-BIOS controls. These have been made by someone digging through the DCS aircraft and finding out all the proper arguments for manipulating the cockpit controls. It takes some time making mapping all these controls.
 
 ![p51_lua_definitions](https://github.com/DCS-Skunkworks/dcs-bios/assets/10453261/d42f76b2-7b14-463c-8aae-3ce399c5b641)
 
