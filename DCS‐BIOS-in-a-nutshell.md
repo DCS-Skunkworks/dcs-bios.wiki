@@ -33,7 +33,7 @@ Therefore each control has :
 so that it can be read from the byte stream in the receiving end.
 
 ### ```string data```
-String data starts with an address and for each character in the string increases. The data must be converted into a string in the receiving end. It is send in little endian mode.
+String data starts with an address and for each character in the address increases. The data must be converted into a string in the receiving end. It is send in little endian mode.
 
 ## Aircraft Lua Files
 Each aircraft (airframe) has a lua file containing definitions of all the controls. These have been made by someone digging through the DCS aircraft and finding out all the proper arguments for manipulating the cockpit controls. It takes some time making mapping all these controls.
