@@ -37,7 +37,7 @@ Therefore each control has :
 so that it can be read from the byte stream in the receiving end.
 
 ### ```string data```
-String data starts with an address and for each character in the address increases. The data must be converted into a string in the receiving end. It is send in little endian mode.
+String data starts with an address and address increases for each character. The data must be converted into a string in the receiving end. It is send in little endian mode. DCS-BIOS sends fixed width strings.
 
 ## DCS-BIOS Control
 This is a cockpit control defined within DCS-BIOS. All controls have some general information but they differ depending on what type of physical control they represent. It can also be a string that is displayed in a cockpit control.
