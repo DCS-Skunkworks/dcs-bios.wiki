@@ -43,8 +43,8 @@ Each aircraft (airframe) has a lua file containing definitions of all the contro
 
 
 ## Aircraft JSON Files
-These are auto-generated from the ```lua files``` each time a mission starts. They are used by DCS-BIOS clients who wants to read the cockpit data from the byte stream.
-Important informaton for the client is :
+These are auto-generated from the ```lua files``` each time a mission starts. They are for communicating with DCS-BIOS.
+Important information for the client is :
 * identifier, control name
 * control type
 * [```input interfaces```](#Receiving), which differs depending of whether it is e.g. a dial or a button
