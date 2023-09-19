@@ -5,6 +5,7 @@
 * [Versions](https://github.com//DCSFlightpanels/dcs-bios/wiki/DCS-BIOS-Versions)
 * [Arduino Library](https://github.com//DCSFlightpanels/dcs-bios/wiki/DCS-BIOS--Arduino-Library)
 * [Tuning](https://github.com//DCSFlightpanels/dcs-bios/wiki/DCS-BIOS-Tuning)
+* [Developer Guide](https://github.com/DCS-Skunkworks/dcs-bios/wiki/Developer-Guide)
 
 
 ![export1](https://github.com/DCSFlightpanels/dcs-bios/assets/10453261/064b7b19-64c7-4dd7-bc2c-876f0ea176d3)
