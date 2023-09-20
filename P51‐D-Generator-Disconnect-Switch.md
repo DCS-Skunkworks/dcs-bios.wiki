@@ -41,7 +41,13 @@ It is Button3 we are interested in. We find information about that in the ```com
 
 You can see that commands starts at ```3000```, so for each button in the list you add ```1```. We can deduce that the ```command ID``` is ```3003```.
 
+To summarize :
+* ```102``` is the argument_id for the switch
+* device category ID is ```14```
+* command ID is ```3003```
+
 Now you have enough information to create the control in DCS-BIOS.
 What you need to decide on now is what type of control it will be in DCS-BIOS. There are a lot of them. This one was simple though. ```P_51D:defineToggleSwitch``` makes the most sense.
 ![p51_gen_lua_definition](https://github.com/DCS-Skunkworks/dcs-bios/assets/10453261/3af4594f-5022-4072-bbf6-bfc6cad3d4a5)
 
+[Back](https://github.com/DCS-Skunkworks/dcs-bios/wiki/Create-a-DCS%E2%80%90BIOS-Control)
