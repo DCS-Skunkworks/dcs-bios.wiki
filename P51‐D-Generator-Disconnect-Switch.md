@@ -48,6 +48,12 @@ To summarize :
 
 Now you have enough information to create the control in DCS-BIOS.
 What you need to decide on now is what type of control it will be in DCS-BIOS. There are a lot of them. This one was simple though. ```defineToggleSwitch``` makes the most sense.
+
 ![p51_gen_lua_definition](https://github.com/DCS-Skunkworks/dcs-bios/assets/10453261/3af4594f-5022-4072-bbf6-bfc6cad3d4a5)
+
+* ```GEN```, this is the unique name for the DCS-BIOS control, name your controls so it is easy to understand what it is.
+* ```Right Switch Panel``` is the category, the rest of the switches on the same panel would use this category too.
+* ```Generator```, description. Here you can add a little more context if necessary.
+
 
 [Back](https://github.com/DCS-Skunkworks/dcs-bios/wiki/Create-a-DCS%E2%80%90BIOS-Control)
