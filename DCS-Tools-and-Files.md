@@ -12,3 +12,6 @@ You are going to need to search for information in lua files located here ```DCS
 * ```clickabledata.lua```, here the controls are composed
 
 There are other files too, it depends on the developer of the DCS model. 
+
+
+[Back](https://github.com/DCS-Skunkworks/dcs-bios/wiki/How-to-create-a-DCS%E2%80%90BIOS-module)
