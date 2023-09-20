@@ -25,4 +25,4 @@ What we need now is to find the range for this dial.
 
 ![detrola_lua_entry](https://github.com/DCS-Skunkworks/dcs-bios/assets/10453261/1e0293d3-7b49-4b1b-bfc1-ad146b028f77)
 
-The first values to try with a new control are ```{0,1}```. This doesn't work for all however and you need to figure out the limits by trial and error. Using a 
+The first values to try with a new control are ```{0,1}```. This doesn't work for all however and you need to figure out the limits by trial and error. Use [CTRL Ref](https://github.com/DCS-Skunkworks/dcs-bios/wiki/DCS-BIOS-Control-Reference-Page) to see that the cockpit control moves to both ends of the range. If not then adjust either lower or higher value or both.
