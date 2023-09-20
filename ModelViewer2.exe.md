@@ -17,3 +17,7 @@ You can see in the 2nd image that the ```argument_id``` for hiding the pilot was
 
 ![p51_pilot_unvisible](https://github.com/DCS-Skunkworks/dcs-bios/assets/10453261/884aa360-84c9-4aa9-81ad-7fa31d029722)
 
+
+## Move Around
+![moved_observation_point](https://github.com/DCS-Skunkworks/dcs-bios/assets/10453261/e7d8d229-c26f-43e4-ad1c-e31b26e4619c)
+
