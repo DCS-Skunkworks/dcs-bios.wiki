@@ -1,6 +1,5 @@
 ## Tools
-* ```DCS World\bin\ModelViewer2.exe``` lets you explore the cockpit and all the controls. It is with this tool you get the ```argument_id``` for a control.
-Once the tools is running you open the cockpit ```edm``` file which is located in ```DCS World\Mods\aircraft\<airplane>\Cockpit\Shape\```.
+* [DCS World\bin\ModelViewer2.exe](https://github.com/DCS-Skunkworks/dcs-bios/wiki/ModelViewer2.exe) lets you explore the cockpit and all the controls. It is with this tool you get the ```argument_id``` for a control. Once the tools is running you open the cockpit ```edm``` file which is located in ```DCS World\Mods\aircraft\<airplane>\Cockpit\Shape\```.
 * You need a good program for searching files. You are going to have to search multiple cockpit files a lot in the folder mentioned below.
 
 ## Files
