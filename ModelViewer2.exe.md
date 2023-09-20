@@ -1,8 +1,19 @@
 ## Model viewer tips
 
-* Left Mouse to pan around
-* Right Mouse and mouse forward/back to zoom
-* Shift + Right Mouse to move up and down. 
-* Move within the cockpit; tilt forward first with Left Mouse, Shift + Right Mouse and move up and tilt back and you have moved the observation location.
-* Remove the pilot if visible since it often blocks the view of the controls.
+* ```Left Mouse``` to pan around
+* ```Right Mouse``` and mouse forward/back to zoom
+* ```Shift + Right Mouse``` Mouse to move up and down. 
+* Move within the cockpit; tilt forward first with ```Left Mouse``` until looking almost down, ```Shift + Right Mouse``` and move *up* and tilt back up and you have moved the observation location.
+* Hide the pilot if visible since it often blocks the view of the controls.
+* ```Show``` => ```Show connectors``` toggles the the bounding boxes around the controls
+## Arg Window
+All controls have an ```argument_id```. You can use the slider in the ```Arg Window``` to make them move.
+
+![arg_window](https://github.com/DCS-Skunkworks/dcs-bios/assets/10453261/e7f5afbe-2a3a-4705-b3ce-f2ee38a87dba)
+
+## Hide the pilot
+You can see in the 2nd image that the ```argument_id``` for hiding the pilot was ```540```.
+![p51_pilot_visible](https://github.com/DCS-Skunkworks/dcs-bios/assets/10453261/0d17b4b5-55e0-45bd-9594-d5cbccbed472)
+
+![p51_pilot_unvisible](https://github.com/DCS-Skunkworks/dcs-bios/assets/10453261/884aa360-84c9-4aa9-81ad-7fa31d029722)
 
