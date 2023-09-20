@@ -42,7 +42,7 @@ It is Button3 we are interested in. We find information about that in the ```com
 You can see that commands starts at ```3000```, so for each button in the list you add ```1```. We can deduce that the ```command ID``` is ```3003```.
 
 To summarize :
-* ```102``` is the ```argument_id``` for the switch
+* ```argument_id``` is ```102```
 * ```device category ID``` is ```14```
 * ```command ID``` is ```3003```
 
