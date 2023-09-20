@@ -21,6 +21,7 @@ Using same techniques as with the [P51‐D Generator Disconnect Switch](https://
 * ```device category ID``` is ```26```
 * ```command ID``` is ```3004```
 
+An electrical control like this with a free range of motion between minimum and maximum is usually defined with ```definePotentiometer```.
 What we need now is to find the range for this dial.
 
 ![detrola_lua_entry](https://github.com/DCS-Skunkworks/dcs-bios/assets/10453261/1e0293d3-7b49-4b1b-bfc1-ad146b028f77)
