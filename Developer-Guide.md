@@ -5,5 +5,5 @@ Here you will find information on how to contribute to DCS-BIOS, good practices 
 * [Contributing](https://github.com/DCS-Skunkworks/dcs-bios/wiki/Contributing)
 * [How to create a DCS-BIOS Module](https://github.com/DCS-Skunkworks/dcs-bios/wiki/How-to-create-a-DCS%E2%80%90BIOS-module)
 * [Troubleshoot a DCS-BIOS Control](https://github.com/DCS-Skunkworks/dcs-bios/wiki/Troubleshoot-a-DCS%E2%80%90BIOS-Control)
-* [Testing](https://github.com/DCS-Skunkworks/dcs-bios/wiki/How-to-create-a-DCS%E2%80%90BIOS-module)
-* [Common problems](https://github.com/DCS-Skunkworks/dcs-bios/wiki/How-to-create-a-DCS%E2%80%90BIOS-module)
+* [Testing](https://github.com/DCS-Skunkworks/dcs-bios/wiki/Developer-Guide)
+* [Common problems](https://github.com/DCS-Skunkworks/dcs-bios/wiki/Developer-Guide)
