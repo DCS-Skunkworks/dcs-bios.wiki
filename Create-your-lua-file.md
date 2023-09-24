@@ -4,7 +4,14 @@
 ## Header
 We will use P-51D (P-51D.json) as an example :
 
-![p51_module_header](https://github.com/DCS-Skunkworks/dcs-bios/assets/10453261/7d439fad-bdca-41f8-80f0-7de9ff05c766)
+```lua
+module("P-51D", package.seeall)
+
+local Module = require("Module")
+
+--- @class P-51D : Module
+local P_51D = Module:new("P-51D", 0x5000, { "P-51D", "TF-51D", "P-51D-30-NA" })
+```
 
 * ```P-51D``` is the DCS-BIOS Module Name, also the file name.
 * The ```0x5000``` is the base address for this module, this must not collide with other modules. A new address can be found from ```addresses.txt``` in the doc folder.
