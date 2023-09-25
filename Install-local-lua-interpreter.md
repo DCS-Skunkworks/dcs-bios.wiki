@@ -1,3 +1,5 @@
+This maybe more useful for extensive development.
+
 It is often useful to test lua snippets locally without having to start a DCS mission.
 
 Follow [this](http://lua-users.org/wiki/BuildingLuaInWindowsForNewbies) guide for installing on Windows.
