@@ -1,10 +1,16 @@
-This maybe more useful for extensive development.
+It is recommended to install a local lua interpreter. By having this you can ```"compile"``` DCS-BIOS (generate the JSON files). This will catch syntax and other errors without having to use DCS and is much faster.
 
-It is often useful to test lua snippets locally without having to start a DCS mission.
+It is also often useful to test lua snippets locally to make sure the syntax and result is correct, no need to have DCS running.
 
+This will of course not show any runtime errors within DCS-BIOS. 
+
+## [Installation alternative 1](https://sourceforge.net/projects/luabinaries/files/5.1.5/Tools%20Executables/lua-5.1.5_Win64_bin.zip/download)
+
+
+## Installation alternative 2
 Follow [this](http://lua-users.org/wiki/BuildingLuaInWindowsForNewbies) guide for installing on Windows.
 
 You may stumble upon this [v.5.1.5 bug](https://stackoverflow.com/questions/52633481/lua-5-1-5s-makefile-produces-errors-for-me) also.
 
-* Add the lua ```bin``` to your enviroment path variable
+* Add the lua ```bin``` folder to your enviroment path variable
 * Run like ```lua test.lua```
