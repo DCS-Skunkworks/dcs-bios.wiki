@@ -14,3 +14,8 @@ You may stumble upon this [v.5.1.5 bug](https://stackoverflow.com/questions/5263
 
 * Add the lua ```bin``` folder to your enviroment path variable
 * Run like ```lua test.lua```
+
+##
+Check the ```bin``` directory of you lua installation. There should be ```lua.exe```, you also need ```lua5.1.exe``` because that is what is called from VS Code. If you only have ```lua 5.1.5``` installed then make a copy of the ```lua.exe``` and rename it to ```lua5.1.exe```. If you have several versions installed then rename ```lua.exe```.
+
+This enables having multiple versions of lua installed.
