@@ -13,7 +13,7 @@
 DCS-BIOS exports (sends) cockpit data from Digital Combat Simulator (DCS) over a UDP socket.
 
 
-* uint data, stating the position for a ```switch```, ```dial```, ```knob```
+* ushort data, stating the position for a ```switch```, ```dial```, ```knob```
 * string data, can be frequencies ```127.000``` or other information from a cockpit display e.g. ```Waypoint : 1```
 
 ## Receiving
@@ -26,7 +26,7 @@ DCS-BIOS listens for commands from the user on a TCP socket. Depending on comman
 
 ## Encoding
 
-### ```uint data```
+### ```ushort data```
 Data is encoded so that as many controls as possible are included in the same byte. 
 
 Therefore each control has :
