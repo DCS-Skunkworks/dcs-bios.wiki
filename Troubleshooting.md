@@ -40,9 +40,7 @@ _There are some instances where there will be conflicts between BIOS and other c
 * If you Use the BuddyFox A-10C UFC make sure in the export.lua the entry for raygun is above the BIOS entry _(see above)_ and use the latest Version of
 Raygun.
 
-* To check Bios is working: delete all files in the Json Folder, except these 3:
- 
-> A-10C_CDU.json / AH-64D_EUFD.json / A-10C_ARC-210.json
+* To check Bios is working: delete all files in the Json Folder
 
 You found them in:
 
