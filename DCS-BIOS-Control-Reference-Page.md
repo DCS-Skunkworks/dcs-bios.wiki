@@ -19,8 +19,13 @@ There are currently two alternatives:
 BORT is a CTRL-REF page that contains all information needed if you are doing Arduino programming. It is a fast, lightweight application.
 You will find the latest release [here](https://github.com/DCS-Skunkworks/Bort/releases).
 
+![bort_screen](https://github.com/DCS-Skunkworks/dcs-bios/assets/10453261/e18df099-0e97-4a4f-8f53-7bb0edbdcb61)
+
+
 ### ctrlref.exe
 Is included with each DCSFP [release](https://github.com//DCSFlightpanels/DCSFlightpanels/releases).
+
+![ctrlref_screen](https://github.com/DCS-Skunkworks/dcs-bios/assets/10453261/32ca7480-c2e7-4ed9-98c9-62cf2b7cb038)
 
 
 These applications do not need any other setting than the path to the DCS-BIOS JSON files.
