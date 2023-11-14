@@ -3,7 +3,7 @@
 
 * **Installation of DCS-BIOS**
   * **Download**
-    * Download [DCS-BIOS](https://github.com/DCSFlightpanels/dcs-bios/releases)
+    * Download [DCS-BIOS](https://github.com/DCS-Skunkworks/dcs-bios/releases)
     * Select a release.
     * Click on _Assets_ to expand a list of downloadable files.
     * Download the zip file DCS-BIOS_x.x.xx.zip.
