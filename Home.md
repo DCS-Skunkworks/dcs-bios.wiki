@@ -8,7 +8,7 @@
 * [Developer Guide](https://github.com/DCS-Skunkworks/dcs-bios/wiki/Developer-Guide)
 
 
-![export1](https://github.com/DCSFlightpanels/dcs-bios/assets/10453261/064b7b19-64c7-4dd7-bc2c-876f0ea176d3)
+![export1](https://github.com/DCS-Skunkworks/dcs-bios/assets/10453261/064b7b19-64c7-4dd7-bc2c-876f0ea176d3)
 
 
-![export2](https://github.com/DCSFlightpanels/dcs-bios/assets/10453261/f7a266f1-9366-45a6-ba2c-923cea4d9a37)
+![export2](https://github.com/DCS-Skunkworks/dcs-bios/assets/10453261/f7a266f1-9366-45a6-ba2c-923cea4d9a37)
