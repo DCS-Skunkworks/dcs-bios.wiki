@@ -48,7 +48,7 @@ You found them in:
 
 After you start an flight and take control of the airplane, all files should rewrite and all files are back again
 
-* Also test with the **CTRL-Ref** [DCS-BIOS Control Reference Page](https://github.com/DCSFlightpanels/dcs-bios/wiki/DCS-BIOS-Control-Reference-Page).
+* Also test with the **CTRL-Ref** [DCS-BIOS Control Reference Page](https://github.com/DCS-Skunkworks/dcs-bios/wiki/DCS-BIOS-Control-Reference-Page).
 
 * If the master branch not working correct, try to redo the Json Files. (See Point 2) 
   Start an flight and take control of any Plane
@@ -56,7 +56,7 @@ After you start an flight and take control of the airplane, all files should rew
 * Hamachi can make Problems with BIOS. You can send commands but not receive Data.
   Disable the Hamachi interface in the windows network adapters and it should work.
 
-* If CTRL-Ref Page works but you still don't get data to DCSFP you might need to [change the IP for the DCS-BIOS UDP socket.](https://github.com//DCSFlightpanels/dcs-bios/wiki/DCS-BIOS-UDP-Communications)
+* If CTRL-Ref Page works but you still don't get data to DCSFP you might need to [change the IP for the DCS-BIOS UDP socket.](https://github.com/DCS-Skunkworks/dcs-bios/wiki/DCS-BIOS-UDP-Communications)
 
 ## **BuddyFox A-10C UFC**
 * If you using it, plug it direct into an USB Port on the PC and not in an USB-HUB. Else the Master Caution Light wont work.
