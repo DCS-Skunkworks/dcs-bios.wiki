@@ -23,7 +23,7 @@ There are different downloads depending on whether you are using _DCS Official R
 
 
 ## DCS Official Release
-Download latest official DCS-BIOS release. 
+Download latest official DCS-BIOS release. This is compatible with your DCS Official installation.
 * Go to DCS-BIOS main page and click [Releases](https://github.com//DCSSkunkworks/dcs-bios/releases).
 * Download the zip file containing all the necessary files.
 * [Follow the installation instructions](https://github.com//DCSSkunkworks/dcs-bios/wiki/Installation).
@@ -32,7 +32,7 @@ Download latest official DCS-BIOS release.
 
 
 ## DCS openbeta
-Download _master branch_ source code. 
+Download _master branch_ source code *or* the nightly release build which is found under [DCS-BIOS Openbeta](https://github.com/DCS-Skunkworks/dcs-bios/releases).  This is compatible with your DCS.openbeta installation.
 * Go to DCS-BIOS [Releases](https://github.com//DCSSkunkworks/dcs-bios/releases) and download the ```DCS-BIOS Openbeta```
 * Click _Download ZIP_ containing all the necessary files.
 * [Follow the installation instructions](https://github.com//DCSSkunkworks/dcs-bios/wiki/Installation).
