@@ -39,6 +39,10 @@ Download _master branch_ source code.
 ![Uploading download_openbeta_dcsbios_1.png…]()
 
 # DCS Script Folder
+```C:\Users\<your username>\Saved Games\DCS\Scripts```
+
+```C:\Users\<your username>\Saved Games\DCS.openbeta\Scripts```
+
 If the scripts folder does not exist then create it. The folder should look like this after you have copied DCS-BIOS there.
 
 ![scripts_folder](https://github.com/DCS-Skunkworks/dcs-bios/assets/10453261/3fb0d1c0-920b-4c4a-95e8-9f2cd417b456)
