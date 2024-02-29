@@ -8,12 +8,12 @@ DCS-BIOS core code has been almost 100% refactored which means that it is easier
 There are new name rules set for a control's identifier, it must be <i>alphanumeric</i>, <i>uppercase</i> and words are separated by <i>underscore</i>. The name <i>must start with a letter</i>.<br>
 <b>FLAPS_SWITCH</b> is valid<br>
 <b>FLAPS-Switch</b> is invalid<br>
-<b>1ST_CYCLE_SWITCH</b> is invalid<br>
+<b>1ST_RADIO_BUTTON</b> is invalid<br>
 
 Release cycle will be :<br>
 - Nightly build<br>
 - Weekly release (<i>when there are pending changes</i>)<br>
-<br>
+
 <br>Add addresses header by @maciekish in https://github.com/DCS-Skunkworks/dcs-bios/pull/177
 <br>Fix for the "attempt to concatenate local 'identifier' (a nil value)" issue by @maciekish in https://github.com/DCS-Skunkworks/dcs-bios/pull/180
 <br>Add missing Huey descriptions by @emcek in https://github.com/DCS-Skunkworks/dcs-bios/pull/181
