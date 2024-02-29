@@ -112,11 +112,6 @@ Release cycle will be :<br>
 <br>Migrate F-86F Sabre to new module type by @charliefoxtwo in https://github.com/DCS-Skunkworks/dcs-bios/pull/297
 <br>Migrate C-101 to new module type by @charliefoxtwo in https://github.com/DCS-Skunkworks/dcs-bios/pull/298
 <br>Convert ProtocolIO to lua module by @charliefoxtwo in https://github.com/DCS-Skunkworks/dcs-bios/pull/299
-<br>Update README.adoc by @jdahlblom in https://github.com/DCS-Skunkworks/dcs-bios/pull/301
-<br>Update README.adoc by @jdahlblom in https://github.com/DCS-Skunkworks/dcs-bios/pull/302
-<br>Update README.adoc by @jdahlblom in https://github.com/DCS-Skunkworks/dcs-bios/pull/303
-<br>Update README.adoc by @jdahlblom in https://github.com/DCS-Skunkworks/dcs-bios/pull/304
-<br>Update README.adoc by @jdahlblom in https://github.com/DCS-Skunkworks/dcs-bios/pull/305
 <br>Added message to nightly build by @jdahlblom in https://github.com/DCS-Skunkworks/dcs-bios/pull/306
 <br>#50 Right-align IFEI fuel text by @charliefoxtwo in https://github.com/DCS-Skunkworks/dcs-bios/pull/219
 <br>Define variable step tumb by @jdahlblom in https://github.com/DCS-Skunkworks/dcs-bios/pull/308
