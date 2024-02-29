@@ -1,13 +1,26 @@
 <details>
+<summary><b>Upcoming release</b></summary>
+
+
+DCS Offical Changelog : [2.9.3.51704](https://www.digitalcombatsimulator.com/en/news/changelog/stable/2.9.3.51704/) <br>
+
+
+<b>Changelog Modules:</b> <br>
+
+
+<b>Changelog DCS-BIOS:</b> <br>
+</details>
+
+<details>
 <summary><b>DCS Stable Update 2.8.7</b></summary>
 
 
-+All planes state [2.8.7.42718](https://www.digitalcombatsimulator.com/en/news/changelog/stable/2.8.7.42718/) <br>
+DCS Offical Changelog : [2.8.7.42718](https://www.digitalcombatsimulator.com/en/news/changelog/stable/2.8.7.42718/) <br>
 
 +Add MB-339 - Finished <br>
 +Add F-15E <br>
 
-<b>Changelog Planes:</b> <br>
+<b>Changelog Modules:</b> <br>
 #A-10C - Improvement for ARC-210 incl. Frequency Export <br>
 #AH-64D - Fix Chaff/Flare Count issue  <br>
 #AJS37 - Fix for #170; add missing gauges <br>
@@ -20,7 +33,7 @@
 #P-47 - fix for #174 <br>
 #Yak-52 - fix for Gyro <br>
 
-<b>Changelog BIOS:</b> <br>
+<b>Changelog DCS-BIOS:</b> <br>
 #Update README.adoc    <br>
 #Update jquery to 3.7.0 <br>
 #Add links to arduino examples and Bort <br>
