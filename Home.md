@@ -1,3 +1,6 @@
+[Release notes](https://github.com/DCS-Skunkworks/dcs-bios/wiki/Release-notes)
+
+
 * [What do I download?](https://github.com//DCSFlightpanels/dcs-bios/wiki/What-do-I-download%3F)
 * [Troubleshooting](https://github.com//DCSFlightpanels/dcs-bios/wiki/Troubleshooting)
 * [Installation](https://github.com//DCSFlightpanels/dcs-bios/wiki/Installation)
