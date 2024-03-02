@@ -20,7 +20,7 @@ You can read the ```Args``` (```argument_id```) using ```device 0``` and test co
 Using the information from DCS offical lua files, ```dcs-insight``` and ```Bort```/```BIOSBuddy``` you have enough information to test various values in the ```dcs-bios``` control's lua in order to get it working.
 
 ### Example
-These were changed with the first unified release in the ```Mirage F1```.
+These were changed with the first unified release in the ```Mirage F1``` ```IFF``` panel.
 
 ![2024-03-02_132517](https://github.com/DCS-Skunkworks/dcs-bios/assets/10453261/5e902011-f314-4ce4-b136-2aac655f0817)
 
