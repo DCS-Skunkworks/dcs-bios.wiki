@@ -22,7 +22,7 @@ You will find the latest release [here](https://github.com/DCS-Skunkworks/Bort/r
 ![bort_screen](https://github.com/DCS-Skunkworks/dcs-bios/assets/10453261/e18df099-0e97-4a4f-8f53-7bb0edbdcb61)
 
 
-### BIOSBuddy
+### [BIOSBuddy](https://github.com/DCS-Skunkworks/BIOSBuddy)
 Latest release found [here](https://github.com/DCS-Skunkworks/BIOSBuddy/releases).
 
 ![b1](https://github.com/DCS-Skunkworks/dcs-bios/assets/10453261/43ffa0d1-0e3a-4705-9cf6-7e7c7df6a2db)
