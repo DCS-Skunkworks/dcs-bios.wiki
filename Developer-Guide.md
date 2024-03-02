@@ -5,4 +5,4 @@ Here you will find information on how to contribute to DCS-BIOS, good practices 
 * [Install lua interpreter](https://github.com/DCS-Skunkworks/dcs-bios/wiki/Install-local-lua-interpreter)
 * [Contributing](https://github.com/DCS-Skunkworks/dcs-bios/wiki/Contributing)
 * [How to create a DCS-BIOS Module](https://github.com/DCS-Skunkworks/dcs-bios/wiki/How-to-create-a-DCS%E2%80%90BIOS-module)
-* [Troubleshooting a DCS-BIOS Control](https://github.com/DCS-Skunkworks/dcs-bios/wiki/Troubleshoot-a-DCS%E2%80%90BIOS-Control)
+* [Troubleshooting a DCS-BIOS Control](https://github.com/DCS-Skunkworks/dcs-bios/wiki/Troubleshooting-a-DCS%E2%80%90BIOS-Control)
