@@ -13,8 +13,9 @@
 * ```Args``` (```argument_id```) changes, this is less common. This is the value you see in the ```ModelViewer```
 
 ### How to find out what values the control are using in DCS
-Install [dcs-insight](https://github.com/DCS-Skunkworks/dcs-insight). This tool will give you the exact values for the control you are looking at.
+* Install [dcs-insight](https://github.com/DCS-Skunkworks/dcs-insight). This tool will give you the exact values for the control you are looking at.
 You can read the ```Args``` (```argument_id```) using ```device 0``` and test commands.
+* Read the DCS lua files found in the ```<aircraft>/Cockpit/Scripts/``` folder
 
 ### Testing
 Using the information from DCS offical lua files, ```dcs-insight``` and ```Bort```/```BIOSBuddy``` you have enough information to test various values in the ```dcs-bios``` control's lua in order to get it working.
