@@ -4,7 +4,7 @@
 * [What do I download?](https://github.com//DCSFlightpanels/dcs-bios/wiki/What-do-I-download%3F)
 * [Troubleshooting](https://github.com//DCSFlightpanels/dcs-bios/wiki/Troubleshooting)
 * [Installation](https://github.com//DCSFlightpanels/dcs-bios/wiki/Installation)
-* [DCS-BIOS Control Reference Page (ctrlref)](https://github.com//DCSFlightpanels/dcs-bios/wiki/DCS-BIOS-Control-Reference-Page)
+* [DCS-BIOS Control Reference Page](https://github.com//DCSFlightpanels/dcs-bios/wiki/DCS-BIOS-Control-Reference-Page)
 * [Versions](https://github.com//DCSFlightpanels/dcs-bios/wiki/DCS-BIOS-Versions)
 * [Arduino Library](https://github.com//DCSFlightpanels/dcs-bios/wiki/DCS-BIOS--Arduino-Library)
 * [Tuning](https://github.com//DCSFlightpanels/dcs-bios/wiki/DCS-BIOS-Tuning)
