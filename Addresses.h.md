@@ -2,10 +2,10 @@
 
 Every ```DCS-BIOS control``` needs some or all values for ```address```, ```mask``` or ```shift```. The ```DCS-BIOS``` developers while maintaining the modules tries to keep these values from changing. However, sometimes it isn't possible to avoid changes.
 
-The result for you when they *do change* is:
-* your sketch stops working
-* you need to identify which value has changed
-* you need to update your sketches
+The end result for you when they *do change* is:
+* sketch stops working
+* value that has changed must be identified
+* sketches must be updated
 
 This can be time-consuming and error prone.
 There is a file ```dcs-bios\Scripts\DCS-BIOS\doc\Addresses.h``` that holds all these values in ```macros```. It is auto-generated when a DCS mission starts.
