@@ -1,3 +1,2 @@
-Here you find an updated and extended BIOS Library:
-
-https://github.com/DCS-Skunkworks/dcs-bios-arduino-library/releases
+* [Arduino Library Releases]https://github.com/DCS-Skunkworks/dcs-bios-arduino-library/releases
+* [Addresses.h](https://github.com/DCS-Skunkworks/dcs-bios/wiki/Addresses.h)
