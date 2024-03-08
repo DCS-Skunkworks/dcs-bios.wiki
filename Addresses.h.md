@@ -10,7 +10,7 @@ The end result for you when they *do change* is:
 This can be time-consuming and error prone.
 There is a file ```dcs-bios\Scripts\DCS-BIOS\doc\Addresses.h``` that holds all these values in ```macros```. It is auto-generated when a DCS mission starts.
 
-If you reference these ```macros``` instead your maintenance of your sketches will be easier when for some reason these values changes. You will still need to re-upload the sketch with the changed ```Addresses.h``` *but you won’t have to modify your sketches*.
+If you reference these ```macros``` instead the maintenance of your sketches will be much easier when for some reason these values changes. You will still need to compile and re-upload the sketch with the changed ```Addresses.h``` *but you won’t have to modify your sketches*.
 
 Showing the differences using the ```A-10C``` ```CDU 0``` button.
 
