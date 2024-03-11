@@ -1,5 +1,9 @@
 ![addresses](https://github.com/DCS-Skunkworks/dcs-bios/assets/10453261/5e6a28ea-651c-41b1-bb81-66124f9854f2)
 
+### The location of ```Addresses.h```
+The developers are still looking for a solution on how to include this header file for the Arduino user. So consider this a temporary fix for the time being.
+
+### General information
 Every ```DCS-BIOS control``` needs some or all values for ```address```, ```mask``` or ```shift```. The ```DCS-BIOS``` developers, while maintaining the modules tries to keep these values from changing. However, sometimes it isn't possible to avoid changes.
 
 The end result for you when they *do change* is:
@@ -43,5 +47,6 @@ Look carefully which macro to use.
 * _A contains only ```address```
 * _AM contains ```address``` and ```mask```
 
-### Add ```Addresses.h``` to your sketch
-In the ```Arduino IDE``` go to ```Sketch``` => ```Add File``` and select ```Addresses.h```. You can then compile the code referencing these macros.
+### Include ```Addresses.h``` to your sketch
+
+```#include "C:\Users\<your username>\Saved Games\DCS\Scripts\DCS-BIOS\doc\Addresses.h"```
