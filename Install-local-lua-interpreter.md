@@ -8,6 +8,8 @@ This will of course not show any runtime errors within DCS-BIOS.
 
 
 ## Installation alternative 2
+[TDM GCC can be found here](https://github.com/jmeubank/tdm-gcc/releases).
+
 Follow [this](http://lua-users.org/wiki/BuildingLuaInWindowsForNewbies) guide for installing on Windows.
 
 You may stumble upon this [v.5.1.5 bug](https://stackoverflow.com/questions/52633481/lua-5-1-5s-makefile-produces-errors-for-me) also.
