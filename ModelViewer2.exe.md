@@ -4,8 +4,8 @@
 * ```Right Mouse``` and mouse forward/back to zoom
 * ```Shift + Right Mouse``` Mouse to move up and down. 
 * Move within the cockpit; tilt forward first with ```Left Mouse``` until looking almost down, ```Shift + Right Mouse``` and move *up*, once the observation point has changed you tilt back up.
-* Hide the pilot if visible since it often blocks the view of the controls.
-* ```Show``` => ```Show connectors``` toggles the the bounding boxes around the controls. It is trial and error to find the pilot's ```argument_id```.
+* Hide the pilot if visible since it often blocks the view of the controls. It is trial and error to find the pilot's ```argument_id```.
+* ```Show``` => ```Show connectors``` toggles the the bounding boxes around the controls
 ## Arg Window
 All controls have an ```argument_id```. You can use the slider in the ```Arg Window``` to make switches, dials to move or lamps to light up.
 
