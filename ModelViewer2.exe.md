@@ -7,7 +7,7 @@
 * Hide the pilot if visible since it often blocks the view of the controls.
 * ```Show``` => ```Show connectors``` toggles the the bounding boxes around the controls
 ## Arg Window
-All controls have an ```argument_id```. You can use the slider in the ```Arg Window``` to make them move.
+All controls have an ```argument_id```. You can use the slider in the ```Arg Window``` to make switches, dials to move or lamps to light up.
 
 ![arg_window](https://github.com/DCS-Skunkworks/dcs-bios/assets/10453261/e7f5afbe-2a3a-4705-b3ce-f2ee38a87dba)
 
