@@ -6,6 +6,8 @@ Table of contents
 * [Fork DCS-BIOS to your own Github page](#Fork-DCS-BIOS-to-your-own-Github-page)
 * [Install Github Desktop and clone your fork](#Install-Github-Desktop-and-clone-your-fork)
 * [Editing code and creating a pull request](#Editing-code-and-creating-a-pull-request)
+* [Sync your fork](#Sync-your-fork)
+* [Delete your branches](#Delete-your-branches)
 * [Setup local lua interpreter](#Setup-local-lua-interpreter)
 
 
@@ -124,10 +126,11 @@ If you are requested to make changes, just commit and push the changes in Github
 ![pr9](https://github.com/DCS-Skunkworks/dcs-bios/assets/10453261/b042dbde-1c1e-45cf-8361-8ab7dca4e19a)
 
 ## Sync your fork
-Once your PR has been merged you need to sync your fork and you can delete the branch from your ```local repository``` and from your ```Github account repository```.
+Once your PR has been merged you need to sync ```your fork``` and you can delete the branch from your ```local repository``` and from your ```Github account repository```.
 
 ![synch_fork](https://github.com/DCS-Skunkworks/dcs-bios/assets/10453261/238e991a-b9a4-4550-944c-d497efb6fcb6)
 
+## Delete your branches
 When you know your work is merged there is no need to keep the branch any longer and you can delete it via ```Github Desktop```.
 
 ![delete_branch](https://github.com/DCS-Skunkworks/dcs-bios/assets/10453261/69819ce6-d9c8-4531-8dd4-1a51e353af27)
