@@ -99,7 +99,9 @@ This is the last step for you. When you have created the PR someone from the DCS
 * approve it
 * request changes
 * deny it
- 
+
+If you are requested to make changes, just commit and push the changes in Github Desktop and it will show in the PR.
+
 ![pr9](https://github.com/DCS-Skunkworks/dcs-bios/assets/10453261/b042dbde-1c1e-45cf-8361-8ab7dca4e19a)
 
 
