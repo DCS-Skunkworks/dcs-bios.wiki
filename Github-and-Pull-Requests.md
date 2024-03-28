@@ -46,7 +46,7 @@ Select ```Contribute to parent project``` as you will submit PR to the original 
 
 ### Editing code and creating a pull request (PR)
 
-[Use VC Code for editing](https://github.com/DCS-Skunkworks/dcs-bios/wiki/VS-Code-setup)
+[Use VS Code for editing](https://github.com/DCS-Skunkworks/dcs-bios/wiki/VS-Code-setup)
 
 Do the changes you want made. When file is saved it will show in Github Desktop. *If* any other changes are visible then inspect these in case you have modified them by accident.
 
