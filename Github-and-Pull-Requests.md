@@ -1,5 +1,13 @@
 # How to submit PR to the main DCS-BIOS repo
 
+Table of contents 
+
+* [Fork DCS-BIOS to your own Github page](#Fork-DCS-BIOS-to-your-own-Github-page)
+* [Install Github Desktop and clone your fork](#Install-Github-Desktop-and-clone-your-fork)
+* [Editing code and creating a pull request](#Editing-code-and-creating-a-pull-request)
+* [Setup local lua interpreter](#Setup-local-lua-interpreter)
+
+
 ## Fork DCS-BIOS to your own Github page
 
 Click ```Fork``` and a dialog window will open.
@@ -18,7 +26,7 @@ This is how it should look now on *your* Github page.
 
 ![fork3](https://github.com/DCS-Skunkworks/dcs-bios/assets/10453261/3fbe2623-0f3d-48b5-8071-6c60888313af)
 
-### Install Github Desktop and clone your fork
+## Install Github Desktop and clone your fork
 
 ![github_desktop](https://github.com/DCS-Skunkworks/dcs-bios/assets/10453261/ba494f1a-f8a0-4d26-9f38-8dcf27c6a854)
 
@@ -30,11 +38,12 @@ Create a ```directory``` in which your repositories will be.
 
 In Github Desktop click ```Clone repository```.
 
-![clone0](https://github.com/DCS-Skunkworks/dcs-bios/assets/10453261/caae40b5-dbcb-4dd1-a72c-3629fe24d2dc)
+![clone0](https://github.com/DCS-Skunkworks/dcs-bios/assets/10453261/df1d04ae-6b14-4816-acc0-04a8bbb9dce1)
+
 
 ---
 
-Select your ```DCS-BIOS``` fork from the list. Make sure ```Location``` is correct.
+Select your ```DCS-BIOS``` fork from the list. Make sure ```Local path``` is correct. This is the main folder under which all Desktop cloned repos will be under.
 
 ![clone1](https://github.com/DCS-Skunkworks/dcs-bios/assets/10453261/f72ef054-1d34-4bf6-a7a1-25de7d4218cc)
 
@@ -44,9 +53,9 @@ Select ```Contribute to parent project``` as you will submit PR to the original 
 
 ![clone2](https://github.com/DCS-Skunkworks/dcs-bios/assets/10453261/556f47e7-db1b-46a6-8ab4-6ddf480d9d5d)
 
-### Editing code and creating a pull request (PR)
+## Editing code and creating a pull request
 
-[Use VS Code for editing](https://github.com/DCS-Skunkworks/dcs-bios/wiki/VS-Code-setup)
+[Use VS Code for editing](https://github.com/DCS-Skunkworks/dcs-bios/wiki/VS-Code-setup). *Read the information on how to properly setup VS Code to use the correct extensions*.
 
 Do the changes you want made. When file is saved it will show in Github Desktop. *If* any other changes are visible then inspect these in case you have modified them by accident.
 
@@ -105,7 +114,7 @@ If you are requested to make changes, just commit and push the changes in Github
 ![pr9](https://github.com/DCS-Skunkworks/dcs-bios/assets/10453261/b042dbde-1c1e-45cf-8361-8ab7dca4e19a)
 
 
-### Local lua interpreter
+## Setup local lua interpreter
 With a ```local lua interpreter``` you can in ```VS Code``` validate the code and generate the new ```JSON``` files and ```Addresses.h``` file.
 Visit [this](https://github.com/DCS-Skunkworks/dcs-bios/wiki/Install-local-lua-interpreter) page for information on how to install it.
 
