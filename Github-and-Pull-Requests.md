@@ -2,6 +2,7 @@
 
 Table of contents 
 
+* [Workflow](#Workflow)
 * [Files of interest](#Files-of-interest)
 * [Fork DCS-BIOS to your own Github page](#Fork-DCS-BIOS-to-your-own-Github-page)
 * [Install Github Desktop and clone your fork](#Install-Github-Desktop-and-clone-your-fork)
