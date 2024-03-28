@@ -2,11 +2,21 @@
 
 Table of contents 
 
+* [Files of interest](#Files-of-interest)
 * [Fork DCS-BIOS to your own Github page](#Fork-DCS-BIOS-to-your-own-Github-page)
 * [Install Github Desktop and clone your fork](#Install-Github-Desktop-and-clone-your-fork)
 * [Editing code and creating a pull request](#Editing-code-and-creating-a-pull-request)
 * [Setup local lua interpreter](#Setup-local-lua-interpreter)
 
+
+## Files of interest
+
+* \<aircraft\>.json
+* \<aircraft\>.jsonp
+* Addresses.h
+
+Changing an ```<aircraft>.lua``` file might produce changes in other files. This depends on what has changed.
+A new control will change all of above files. If these files changes then include them in the pull request.
 
 ## Fork DCS-BIOS to your own Github page
 
