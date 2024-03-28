@@ -10,6 +10,10 @@ Table of contents
 * [Delete your branches](#Delete-your-branches)
 * [Setup local lua interpreter](#Setup-local-lua-interpreter)
 
+## Workflow
+
+![github_flow_diagram](https://github.com/DCS-Skunkworks/dcs-bios/assets/10453261/0b7068a2-ca37-459a-b159-2f1652d79f89)
+
 
 ## Files of interest
 
