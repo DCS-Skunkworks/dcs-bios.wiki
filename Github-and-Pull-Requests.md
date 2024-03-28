@@ -25,6 +25,10 @@ Table of contents
 Changing an ```<aircraft>.lua``` file might produce changes in other files. This depends on what has changed.
 A new control will change all of above files. If these files changes then include them in the pull request.
 
+You generate the new files by either:
+* starting a DCS mission
+* compile the ```DCS-BIOS``` code via ```VS Code``` (requires local lua interpreter)
+
 ## Fork DCS-BIOS to your own Github page
 
 Click ```Fork``` and a dialog window will open.
