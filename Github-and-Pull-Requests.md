@@ -1,0 +1,105 @@
+# How to submit PR to the main DCS-BIOS repo
+
+## Fork DCS-BIOS to your own Github page
+
+Click ```Fork``` and a dialog window will open.
+
+![fork1](https://github.com/DCS-Skunkworks/dcs-bios/assets/10453261/08244927-65fe-44aa-a762-bff4139cad71)
+
+---
+
+Here just make sure that you are the ```owner``` of the fork.
+
+![fork2](https://github.com/DCS-Skunkworks/dcs-bios/assets/10453261/787ec0d0-0701-48bb-83f5-843050b407d7)
+
+---
+
+This is how it should look now on *your* Github page.
+
+![fork3](https://github.com/DCS-Skunkworks/dcs-bios/assets/10453261/3fbe2623-0f3d-48b5-8071-6c60888313af)
+
+### Install Github Desktop and clone your fork
+
+![github_desktop](https://github.com/DCS-Skunkworks/dcs-bios/assets/10453261/ba494f1a-f8a0-4d26-9f38-8dcf27c6a854)
+
+Login to your Github account in Github Desktop.
+
+Create a ```directory``` in which your repositories will be.
+
+---
+
+In Github Desktop click ```Clone repository```.
+
+![clone0](https://github.com/DCS-Skunkworks/dcs-bios/assets/10453261/caae40b5-dbcb-4dd1-a72c-3629fe24d2dc)
+
+---
+
+Select your ```DCS-BIOS``` fork from the list. Make sure ```Location``` is correct.
+
+![clone1](https://github.com/DCS-Skunkworks/dcs-bios/assets/10453261/f72ef054-1d34-4bf6-a7a1-25de7d4218cc)
+
+---
+
+Select ```Contribute to parent project``` as you will submit PR to the original repository.
+
+![clone2](https://github.com/DCS-Skunkworks/dcs-bios/assets/10453261/556f47e7-db1b-46a6-8ab4-6ddf480d9d5d)
+
+### Editing code and creating a pull request (PR)
+
+[Use VC Code for editing](https://github.com/DCS-Skunkworks/dcs-bios/wiki/VS-Code-setup)
+
+Do the changes you want made. When file is saved it will show in Github Desktop. *If* any other changes are visible then inspect these in case you have modified them by accident.
+
+![pr1](https://github.com/DCS-Skunkworks/dcs-bios/assets/10453261/5ae71d09-69db-42b8-a508-fa7c20a4ce28)
+
+---
+
+Enter a commit message describing the changes. Keep it brief and use the ```Description``` field for longer text. *Do not* click ```Commit``` yet.
+
+![pr2](https://github.com/DCS-Skunkworks/dcs-bios/assets/10453261/3cd9661f-f8b7-401f-abfb-13878352e29c)
+
+---
+
+Now create a new branch for your changes.
+
+![pr3](https://github.com/DCS-Skunkworks/dcs-bios/assets/10453261/0d71b62d-7266-46fd-8854-d7e87b9750a4)
+
+---
+
+You can use the same text as you did for the commit message.
+
+![pr4](https://github.com/DCS-Skunkworks/dcs-bios/assets/10453261/c00ec17f-44b3-4034-8648-f0b2dd67fad8)
+
+---
+
+Bring your changes to the new branch.
+
+![pr5](https://github.com/DCS-Skunkworks/dcs-bios/assets/10453261/cff75639-b6bf-479d-87e8-f34d5555c68e)
+
+---
+
+You can now see the current branch and that it point to the new branch. Now you are ready to click the ```Commit``` button.
+![pr6](https://github.com/DCS-Skunkworks/dcs-bios/assets/10453261/2a7ab5c4-ef7f-46b0-b636-312bf8b212fe)
+
+---
+
+This is how it looks after clicking ```Commit```. Now click ```Publish branch```.
+
+![pr7](https://github.com/DCS-Skunkworks/dcs-bios/assets/10453261/2473efb3-ab2c-404e-9344-7d490dde6df5)
+
+---
+
+Now you want to create a pull request. You can to that from the menu or from your Github fork.
+
+![create_pr](https://github.com/DCS-Skunkworks/dcs-bios/assets/10453261/92535ea7-d62d-4982-b5cc-c55e189e7b63)
+
+---
+
+This is the last step for you. When you have created the PR someone from the DCS-BIOS team will look at it and:
+* approve it
+* request changes
+* deny it
+ 
+![pr9](https://github.com/DCS-Skunkworks/dcs-bios/assets/10453261/b042dbde-1c1e-45cf-8361-8ab7dca4e19a)
+
+
