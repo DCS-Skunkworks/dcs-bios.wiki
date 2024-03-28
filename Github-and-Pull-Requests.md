@@ -43,7 +43,7 @@ In Github Desktop click ```Clone repository```.
 
 ---
 
-Select your ```DCS-BIOS``` fork from the list. Make sure ```Local path``` is correct. This is the main folder under which all Desktop cloned repos will be under.
+Select your ```DCS-BIOS``` fork from the list. Make sure ```Local path``` is correct. This is the main folder under which all Github Desktop cloned repos will be.
 
 ![clone1](https://github.com/DCS-Skunkworks/dcs-bios/assets/10453261/f72ef054-1d34-4bf6-a7a1-25de7d4218cc)
 
