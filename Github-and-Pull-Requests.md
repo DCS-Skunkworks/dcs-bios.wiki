@@ -135,6 +135,7 @@ When you know your work is merged there is no need to keep the branch any longer
 
 ![delete_branch](https://github.com/DCS-Skunkworks/dcs-bios/assets/10453261/69819ce6-d9c8-4531-8dd4-1a51e353af27)
 
+The ```Yes delete this branch on the remote``` means the branch on your Github account fork.
 ![delete_branch2](https://github.com/DCS-Skunkworks/dcs-bios/assets/10453261/1f1c9bcc-50db-4397-a1a5-a6e02d708df1)
 
 ## Setup local lua interpreter
