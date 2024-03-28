@@ -105,3 +105,10 @@ If you are requested to make changes, just commit and push the changes in Github
 ![pr9](https://github.com/DCS-Skunkworks/dcs-bios/assets/10453261/b042dbde-1c1e-45cf-8361-8ab7dca4e19a)
 
 
+### Local lua interpreter
+With a ```local lua interpreter``` you can in ```VS Code``` validate the code and generate the new ```JSON``` files and ```Addresses.h``` file.
+Visit [this](https://github.com/DCS-Skunkworks/dcs-bios/wiki/Install-local-lua-interpreter) page for information on how to install it.
+
+![actions](https://github.com/DCS-Skunkworks/dcs-bios/assets/10453261/361064cf-63f5-47d6-81b6-4306268f4b2f)
+
+
