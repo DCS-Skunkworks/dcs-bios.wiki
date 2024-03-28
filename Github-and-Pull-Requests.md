@@ -123,6 +123,16 @@ If you are requested to make changes, just commit and push the changes in Github
 
 ![pr9](https://github.com/DCS-Skunkworks/dcs-bios/assets/10453261/b042dbde-1c1e-45cf-8361-8ab7dca4e19a)
 
+## Sync your fork
+Once your PR has been merged you need to sync your fork and you can delete the branch from your ```local repository``` and from your ```Github account repository```.
+
+![synch_fork](https://github.com/DCS-Skunkworks/dcs-bios/assets/10453261/238e991a-b9a4-4550-944c-d497efb6fcb6)
+
+When you know your work is merged there is no need to keep the branch any longer and you can delete it via ```Github Desktop```.
+
+![delete_branch](https://github.com/DCS-Skunkworks/dcs-bios/assets/10453261/69819ce6-d9c8-4531-8dd4-1a51e353af27)
+
+![delete_branch2](https://github.com/DCS-Skunkworks/dcs-bios/assets/10453261/1f1c9bcc-50db-4397-a1a5-a6e02d708df1)
 
 ## Setup local lua interpreter
 With a ```local lua interpreter``` you can in ```VS Code``` validate the code and generate the new ```JSON``` files and ```Addresses.h``` file.
