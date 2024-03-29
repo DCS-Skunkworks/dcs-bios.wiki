@@ -101,6 +101,8 @@ Now create a new branch for your changes.
 
 You can use the same text as you did for the commit message.
 
+Click ```Create branch```.
+
 ![pr4](https://github.com/DCS-Skunkworks/dcs-bios/assets/10453261/c00ec17f-44b3-4034-8648-f0b2dd67fad8)
 
 ---
@@ -111,7 +113,7 @@ Bring your changes to the new branch.
 
 ---
 
-You can now see the current branch and that it point to the new branch. Now you are ready to click the ```Commit``` button.
+You can now see the current branch and that it points to the new branch. Now you are ready to click the ```Commit``` button.
 
 ![pr6_crop](https://github.com/DCS-Skunkworks/dcs-bios/assets/10453261/3a5b811c-b114-4135-88c7-9fa813eb730b)
 
