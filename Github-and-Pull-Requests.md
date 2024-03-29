@@ -13,7 +13,8 @@ Table of contents
 
 ## Workflow
 
-![github_flow_diagram](https://github.com/DCS-Skunkworks/dcs-bios/assets/10453261/0b7068a2-ca37-459a-b159-2f1652d79f89)
+![workflow](https://github.com/DCS-Skunkworks/dcs-bios/assets/10453261/e37773a0-5660-483c-9896-00e0f72ee34c)
+
 
 
 ## Files of interest
