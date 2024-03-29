@@ -81,13 +81,15 @@ Select ```Contribute to parent project``` as you will submit PR to the original 
 
 Do the changes you want made. When file is saved it will show in Github Desktop. *If* any other changes are visible then inspect these in case you have modified them by accident.
 
-![pr1](https://github.com/DCS-Skunkworks/dcs-bios/assets/10453261/5ae71d09-69db-42b8-a508-fa7c20a4ce28)
+![pr1_crop](https://github.com/DCS-Skunkworks/dcs-bios/assets/10453261/d435376d-c740-4bb8-b133-5239948a0167)
 
 ---
 
-Enter a commit message describing the changes. Keep it brief and use the ```Description``` field for longer text. *Do not* click ```Commit``` yet.
+Enter a commit message describing the changes. Keep it brief and use the ```Description``` field for longer text. 
 
-![pr2](https://github.com/DCS-Skunkworks/dcs-bios/assets/10453261/3cd9661f-f8b7-401f-abfb-13878352e29c)
+*Do not* click ```Commit``` yet.
+
+![pr2_crop](https://github.com/DCS-Skunkworks/dcs-bios/assets/10453261/16ea047a-5cda-42e2-bf4a-a78282acca38)
 
 ---
 
@@ -110,13 +112,14 @@ Bring your changes to the new branch.
 ---
 
 You can now see the current branch and that it point to the new branch. Now you are ready to click the ```Commit``` button.
-![pr6](https://github.com/DCS-Skunkworks/dcs-bios/assets/10453261/2a7ab5c4-ef7f-46b0-b636-312bf8b212fe)
+
+![pr6_crop](https://github.com/DCS-Skunkworks/dcs-bios/assets/10453261/3a5b811c-b114-4135-88c7-9fa813eb730b)
 
 ---
 
 This is how it looks after clicking ```Commit```. Now click ```Publish branch```.
 
-![pr7](https://github.com/DCS-Skunkworks/dcs-bios/assets/10453261/2473efb3-ab2c-404e-9344-7d490dde6df5)
+![pr7_crop](https://github.com/DCS-Skunkworks/dcs-bios/assets/10453261/b2a9c8ff-8783-4efa-ac62-31488d72c89e)
 
 ---
 
