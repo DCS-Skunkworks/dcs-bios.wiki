@@ -112,6 +112,11 @@ Release cycle will be :<br>
 <br>Migrate F-86F Sabre to new module type by @charliefoxtwo in https://github.com/DCS-Skunkworks/dcs-bios/pull/297
 <br>Migrate C-101 to new module type by @charliefoxtwo in https://github.com/DCS-Skunkworks/dcs-bios/pull/298
 <br>Convert ProtocolIO to lua module by @charliefoxtwo in https://github.com/DCS-Skunkworks/dcs-bios/pull/299
+<br>Update README.adoc by @jdahlblom in https://github.com/DCS-Skunkworks/dcs-bios/pull/301
+<br>Update README.adoc by @jdahlblom in https://github.com/DCS-Skunkworks/dcs-bios/pull/302
+<br>Update README.adoc by @jdahlblom in https://github.com/DCS-Skunkworks/dcs-bios/pull/303
+<br>Update README.adoc by @jdahlblom in https://github.com/DCS-Skunkworks/dcs-bios/pull/304
+<br>Update README.adoc by @jdahlblom in https://github.com/DCS-Skunkworks/dcs-bios/pull/305
 <br>Added message to nightly build by @jdahlblom in https://github.com/DCS-Skunkworks/dcs-bios/pull/306
 <br>#50 Right-align IFEI fuel text by @charliefoxtwo in https://github.com/DCS-Skunkworks/dcs-bios/pull/219
 <br>Define variable step tumb by @jdahlblom in https://github.com/DCS-Skunkworks/dcs-bios/pull/308
@@ -232,6 +237,9 @@ Release cycle will be :<br>
 <br>#450 Throw if nil has been provided for non-nullable data elements by @charliefoxtwo in https://github.com/DCS-Skunkworks/dcs-bios/pull/452
 <br>License file renamed by @jdahlblom in https://github.com/DCS-Skunkworks/dcs-bios/pull/455
 <br>bars added, text slightly modified by @jdahlblom in https://github.com/DCS-Skunkworks/dcs-bios/pull/456
+<br>Created README.md, deleted adoc version by @jdahlblom in https://github.com/DCS-Skunkworks/dcs-bios/pull/457
+<br>license link fixed in readme by @jdahlblom in https://github.com/DCS-Skunkworks/dcs-bios/pull/458
+<br>Update README.md by @jdahlblom in https://github.com/DCS-Skunkworks/dcs-bios/pull/459
 <br>Make Lua LS ignore old format modules by @jdahlblom in https://github.com/DCS-Skunkworks/dcs-bios/pull/460
 <br>Remove unused address constants from json files by @charliefoxtwo in https://github.com/DCS-Skunkworks/dcs-bios/pull/454
 <br>Open Beta Patch updates by @WarLord211 in https://github.com/DCS-Skunkworks/dcs-bios/pull/462
@@ -242,6 +250,7 @@ Release cycle will be :<br>
 <br>SA342 migration to Module by @jdahlblom in https://github.com/DCS-Skunkworks/dcs-bios/pull/467
 <br>Fix not owning NS430 causing crash by @charliefoxtwo in https://github.com/DCS-Skunkworks/dcs-bios/pull/472
 <br>FW-190A8 - Fix for #470 & #471 by @WarLord211 in https://github.com/DCS-Skunkworks/dcs-bios/pull/474
+<br>Update README.md by @jdahlblom in https://github.com/DCS-Skunkworks/dcs-bios/pull/475
 <br>F-16CM migration to module by @jdahlblom in https://github.com/DCS-Skunkworks/dcs-bios/pull/468
 <br>Migrate Mirage F1 to new module type by @charliefoxtwo in https://github.com/DCS-Skunkworks/dcs-bios/pull/473
 <br>log_array added to logger by @jdahlblom in https://github.com/DCS-Skunkworks/dcs-bios/pull/469
@@ -264,6 +273,7 @@ Release cycle will be :<br>
 <br>commondata updated json files by @jdahlblom in https://github.com/DCS-Skunkworks/dcs-bios/pull/502
 <br>ns430 remove glow control by @jdahlblom in https://github.com/DCS-Skunkworks/dcs-bios/pull/499
 <br>NS430 updated JSON by @jdahlblom in https://github.com/DCS-Skunkworks/dcs-bios/pull/504
+<br>update readme for average user by @jdahlblom in https://github.com/DCS-Skunkworks/dcs-bios/pull/505
 <br>M2000C Clock Ring Added Only Decrease by @jdahlblom in https://github.com/DCS-Skunkworks/dcs-bios/pull/507
 <br>DCS API metafile updated and by @jdahlblom in https://github.com/DCS-Skunkworks/dcs-bios/pull/509
 <br>Fix Addresses.h not generating by @charliefoxtwo in https://github.com/DCS-Skunkworks/dcs-bios/pull/510
@@ -283,13 +293,32 @@ Release cycle will be :<br>
 <br>AV8BNA ICS_AUX_VOL  ICS_GND_VOL swap by @jdahlblom in https://github.com/DCS-Skunkworks/dcs-bios/pull/533
 <br>F-16C defog lever set to not cycle by @jdahlblom in https://github.com/DCS-Skunkworks/dcs-bios/pull/535
 <br>Mirage F1 Controls updated by @jdahlblom in https://github.com/DCS-Skunkworks/dcs-bios/pull/534
+<br>Node.js 16 actions are deprecated. by @emcek in https://github.com/DCS-Skunkworks/dcs-bios/pull/537
+<br>Remove `physical variant` and `momentary_positions` by @emcek in https://github.com/DCS-Skunkworks/dcs-bios/pull/536
+<br>Remove archived modules and code by @jdahlblom in https://github.com/DCS-Skunkworks/dcs-bios/pull/538
+<br>Update developerguide.adoc by @jdahlblom in https://github.com/DCS-Skunkworks/dcs-bios/pull/539
+<br>Developer guide links prettier by @jdahlblom in https://github.com/DCS-Skunkworks/dcs-bios/pull/541
+<br>Userdoc updated by @jdahlblom in https://github.com/DCS-Skunkworks/dcs-bios/pull/540
+<br>Delete DCS-BIOS-FLIGHTPANELS_Install Guide.pdf by @jdahlblom in https://github.com/DCS-Skunkworks/dcs-bios/pull/542
+<br>Start.html, fix spelling, wording, links by @jdahlblom in https://github.com/DCS-Skunkworks/dcs-bios/pull/543
+<br>Remove planes.html by @jdahlblom in https://github.com/DCS-Skunkworks/dcs-bios/pull/545
+<br>Generate developeruserguide.html by @jdahlblom in https://github.com/DCS-Skunkworks/dcs-bios/pull/547
+<br>Readme.md, fix spelling, wording, remove doc links to repo by @jdahlblom in https://github.com/DCS-Skunkworks/dcs-bios/pull/544
+<br>userguide.adoc, remove old info, fix links by @jdahlblom in https://github.com/DCS-Skunkworks/dcs-bios/pull/546
+<br>Update nightly release zip naming by @charliefoxtwo in https://github.com/DCS-Skunkworks/dcs-bios/pull/548
+<br>Update stylua to v0.20.0 by @charliefoxtwo in https://github.com/DCS-Skunkworks/dcs-bios/pull/549
+<br>AH-64D::PLT_SAI_PITCH_TRIM change command by @jdahlblom in https://github.com/DCS-Skunkworks/dcs-bios/pull/550
+<br>Update L-39.lua by @RB211 in https://github.com/DCS-Skunkworks/dcs-bios/pull/554
+<br>Change description FRONT/BACK to Front/Back by @jdahlblom in https://github.com/DCS-Skunkworks/dcs-bios/pull/555
+<br>#556 Harrier ODU Change case in text lines TEXT to Text by @jdahlblom in https://github.com/DCS-Skunkworks/dcs-bios/pull/557
 
 ## New Contributors
 <br>@maciekish made their first contribution in https://github.com/DCS-Skunkworks/dcs-bios/pull/177
 <br>@emcek made their first contribution in https://github.com/DCS-Skunkworks/dcs-bios/pull/181
 <br>@peterb154 made their first contribution in https://github.com/DCS-Skunkworks/dcs-bios/pull/487
+<br>@RB211 made their first contribution in https://github.com/DCS-Skunkworks/dcs-bios/pull/554
 
-**Full Changelog**: https://github.com/DCS-Skunkworks/dcs-bios/compare/v0.7.49...v0.7.50
+**Full Changelog**: https://github.com/DCS-Skunkworks/dcs-bios/compare/v0.7.49...v0.8
 </details>
 
 <details>
