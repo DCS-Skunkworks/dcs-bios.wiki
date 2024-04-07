@@ -1,6 +1,7 @@
 <details>
-<summary><b>0.8.0</b></summary>
+<summary><b>DCS Unified 2.9.3</b></summary>
 
+```DCS-BIOS v0.8.0```
 
 DCS Offical Changelog : [2.9.3.51704](https://www.digitalcombatsimulator.com/en/news/changelog/stable/2.9.3.51704/) <br>
 
