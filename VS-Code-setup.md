@@ -3,9 +3,6 @@
 ### Opening DCS-BIOS in VS Code
 Always open ```the root folder``` in the DCS-BIOS repository. This way all the settings files for VS Code are loaded.
 
-## DCS API
-Add DCS API definitions file ```DCS_API_defs.lua``` to VS Code ```workspace.library```, with that VS Code can identify the DCS APIs being called from the code.
-
 ## DCS Scripts folder
 Make a symbolic link in your DCS Scripts folder pointing to your git repo. This makes it easy to develop and then handle git operations from the repo location.
 
