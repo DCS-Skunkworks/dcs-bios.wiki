@@ -17,26 +17,25 @@ The links below explains the differences between the various downloads.
 
 
 # DCS-BIOS
-There are different downloads depending on whether you are using _DCS Official Release_ or _openbeta_.
+DCS-BIOS has two different releases, **Stable** and **Prerelease**. It is recommended most users use the Stable release. The Prerelease release may have more recent bugfixes and new modules, however addresses and control identifiers are subject to change without warning.
 
 
 
 
-## DCS Official Release
+## Stable Release (recommended)
 Download latest official DCS-BIOS release. This is compatible with your DCS Official installation.
-* Go to DCS-BIOS main page and click [Releases](https://github.com//DCSSkunkworks/dcs-bios/releases).
-* Download the zip file containing all the necessary files.
+* Go to the [latest stable release](https://github.com/DCS-Skunkworks/dcs-bios/releases/latest).
+* Download the zip file containing all the necessary files (`DCS-BIOS_x.y.z.zip`).
 * [Follow the installation instructions](https://github.com//DCSSkunkworks/dcs-bios/wiki/Installation).
 ![download_stable_dcsbios_1](https://github.com/DCS-Skunkworks/dcs-bios/assets/10453261/7876e3ec-3700-4794-837e-23e6eaaebf70)
 ![download_stable_dcsbios_2](https://github.com/DCS-Skunkworks/dcs-bios/assets/10453261/f855babc-4895-4129-9c56-97a8232641ca)
 
 
-## DCS openbeta
-Download _master branch_ source code *or* the nightly release build which is found under [DCS-BIOS Openbeta](https://github.com/DCS-Skunkworks/dcs-bios/releases).  This is compatible with your DCS.openbeta installation.
-* Go to DCS-BIOS [Releases](https://github.com//DCSSkunkworks/dcs-bios/releases) and download the ```DCS-BIOS Openbeta```
-* Click _Download ZIP_ containing all the necessary files.
+## Prerelease
+Download _master branch_ source code *or* the nightly release build. This version may see breaking changes as controls are added or modified, especially in new aircraft.
+* Go to the [nightly release](https://github.com/DCS-Skunkworks/dcs-bios/releases/tag/latest).
+* Download the zip file containing all the necessary files (`DCS-BIOS_nightly_yyyy-mm-dd.zip`).
 * [Follow the installation instructions](https://github.com//DCSSkunkworks/dcs-bios/wiki/Installation).
-![Uploading download_openbeta_dcsbios_1.png…]()
 
 # DCS Script Folder
 ```C:\Users\<your username>\Saved Games\DCS\Scripts```
